@@ -1,0 +1,5 @@
+{
+  "name": "SocialFlow AI Builder",
+  "description": "A visual drag-and-drop tool to build automated social media chatbots, powered by Gemini for instant flow generation.",
+  "requestFramePermissions": []
+}
